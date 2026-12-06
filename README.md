@@ -12,7 +12,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hello%20there!&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36" width="100%" alt="Waving blue header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Engineering+student+%7C+Curious+builder;Embedded+systems+%7C+IoT+%7C+Robotics;CAD+%7C+Simulation+%7C+Problem-solving;Learning+by+building%2C+testing+%26+improving" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Engineering+Student+%7C+Curious+Builder;Embedded+Systems+%7C+IoT+%7C+Robotics;CAD+%7C+Simulation+%7C+Problem-Solving;Learning+by+Building%2C+Testing+%26+Improving" alt="Typing animation" />
 </a>
 
 <br />
