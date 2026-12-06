@@ -19,9 +19,9 @@
 
 **I enjoy turning classroom concepts into working prototypes, practical experiments, and engineering projects.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_GITHUB_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=2c5364)](https://github.com/YOUR_GITHUB_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/EternaL-Abhinav)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/EternaL-Abhinav)
+[![Profile Views](https://komarev.com/ghpvc/?username=EternaL-Abhinav&style=for-the-badge&color=2c5364)](https://github.com/EternaL-Abhinav)
 
 </div>
 
@@ -181,10 +181,10 @@ A selection of prototypes, coursework projects, and technical explorations I've 
 
 <!-- Replace YOUR_GITHUB_USERNAME in each URL below. These cards are generated dynamically. -->
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EternaL-Abhinav&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EternaL-Abhinav&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=EternaL-Abhinav&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
 ---
@@ -204,8 +204,8 @@ A selection of prototypes, coursework projects, and technical explorations I've 
 I'm always interested in learning from other builders, collaborating on engineering projects, and exchanging ideas.
 
 <p>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://github.com/EternaL-Abhinav"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/EternaL-Abhinav/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
 </p>
 
 <!-- Optional: add your email when you're comfortable making it public. -->
